@@ -1,0 +1,30 @@
+# Replace with your Discord Application ID
+application_id: "1324173529352241152"
+
+# Activity type: 0 = Playing, 1 = Streaming, 2 = Listening, 3 = Watching
+type: 3
+
+# Activity Details
+name: "Death note"
+details: "♛"
+state: "top tier"
+
+# Activity Images
+largeImageKey: "1473091080823111690"
+largeImageText: "DEATH NOTE"
+smallImageKey: "1473294629834199122"
+smallImageText: "Verified"
+
+# Activity URL (optional, works only with certain types)
+url: "https://guns.lol/_ichigo_"
+
+# Activity Buttons (optional)
+buttons:
+  - name: "CHECK MY GUN.LOL"
+    url: "https://guns.lol/_ichigo_"
+  - name: "love her"
+    url: "https://open.spotify.com/track/5BKKy9fIJL5uM9fz1SnqyP"
+
+# Activity Custom status
+custom_status: "death note"
+custom_emoji: "♛"
